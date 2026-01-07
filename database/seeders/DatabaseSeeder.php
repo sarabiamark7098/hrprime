@@ -2,9 +2,8 @@
 
 namespace Database\Seeders;
 
-use App\Models\User;
-// use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+use App\Models\User;
 
 class DatabaseSeeder extends Seeder
 {
@@ -13,11 +12,53 @@ class DatabaseSeeder extends Seeder
    */
   public function run(): void
   {
-    // User::factory(10)->create();
 
-    User::factory()->create([
-      'name' => 'Test User',
-      'email' => 'test@example.com',
+
+    // Call seeders in correct dependency order
+    $this->call([
+
+      /*
+            |--------------------------------------------------------------------------
+            | Location / Geography
+            |--------------------------------------------------------------------------
+            */
+      RegionSeeder::class,
+      ProvinceSeeder::class,
+      CitiesSeeder::class,
+      Barangayb2Seeder::class,
+      Barangayb3Seeder::class,
+      Barangayb4Seeder::class,
+      Barangayb5Seeder::class,
+      BarangaysSeeder::class,
+      PermissionSeeder::class,
+      DivisionSeeder::class,
+      SectionSeeder::class,
+      OfficeLocationSeeder::class,
+      UserSeeder::class,
+
+
+      /*
+            |--------------------------------------------------------------------------
+            | Organizational Structure
+            |--------------------------------------------------------------------------
+            */
+      // DivisionSeeder::class,
+      // SectionSeeder::class,
+      // OfficeLocationSeeder::class,
+
+      /*
+            |--------------------------------------------------------------------------
+            | Employment / HR
+            |--------------------------------------------------------------------------
+      //       */
+      // EmploymentStatusSeeder::class,
+
+      /*
+            |--------------------------------------------------------------------------
+            | Users
+            |--------------------------------------------------------------------------
+            */
+      // UserSeeder::class,
     ]);
   }
 }

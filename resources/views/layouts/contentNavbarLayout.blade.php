@@ -17,6 +17,7 @@ $container = ($container ?? 'container-xxl');
 
 @endphp
 
+
 @section('layoutContent')
 <div class="layout-wrapper layout-content-navbar {{ $isMenu ? '' : 'layout-without-menu' }}">
   <div class="layout-container">
@@ -35,6 +36,7 @@ $container = ($container ?? 'container-xxl');
       <!-- END: Navbar-->
 
 
+
       <!-- Content wrapper -->
       <div class="content-wrapper">
 
@@ -48,13 +50,13 @@ $container = ($container ?? 'container-xxl');
             @yield('content')
 
           </div>
-          <!-- / Content -->
 
-          <!-- Footer -->
+
           @if ($isFooter)
           @include('layouts/sections/footer/footer')
           @endif
-          <!-- / Footer -->
+
+
           <div class="content-backdrop fade"></div>
         </div>
         <!--/ Content wrapper -->
@@ -70,4 +72,8 @@ $container = ($container ?? 'container-xxl');
     <div class="drag-target"></div>
   </div>
   <!-- / Layout wrapper -->
+  @stack('scripts')
   @endsection
+
+
+  

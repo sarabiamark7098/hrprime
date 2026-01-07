@@ -1,308 +1,768 @@
 {
   "menu": [
     {
-      "url": "/",
-      "name": "Dashboards",
-      "icon": "menu-icon tf-icons ri-home-smile-line",
+      "url": "planning/dashboard",
+      "name": "Dashboard",
       "slug": "dashboard",
-      "badge": [
-        "danger",
-        "5"
+      "icon": "menu-icon tf-icons ri-dashboard-line",
+      "roles": [
+        "HR-PLANNING"
+      ]
+    },
+    {
+      "name": "Planning",
+      "icon": "menu-icon tf-icons ri-layout-2-line",
+      "slug": "planning",
+      "roles": [
+        "HR-PLANNING"
       ],
       "submenu": [
         {
-          "url": "/",
-          "name": "Analytics",
-          "slug": "dashboard-analytics"
+          "name": "Employment Data",
+          "slug": "employment-data",
+          "roles": [
+            "HR-PLANNING"
+          ],
+          "submenu": [
+            {
+              "url": "planning/employment-status",
+              "name": "Employment Status",
+              "slug": "employment-status",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            },
+            {
+              "url": "planning/position",
+              "name": "Position",
+              "slug": "position",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            },
+            {
+              "url": "planning/item-numbers",
+              "name": "Item Number",
+              "slug": "item-numbers",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            }
+          ]
+        },
+        {
+          "url": "profile/view",
+          "name": "Employee",
+          "slug": "employee",
+          "roles": [
+            "HR-PLANNING"
+          ]
+        },
+        {
+          "url": "planning/unfilled-positions",
+          "name": "Unfilled Positions",
+          "slug": "unfilled-positions",
+          "roles": [
+            "HR-PLANNING"
+          ]
+        },
+        {
+          "name": "OBSU",
+          "slug": "OBSU",
+          "roles": [
+            "HR-PLANNING"
+          ],
+          "submenu": [
+            {
+              "url": "planning/office-location",
+              "name": "Office Locations",
+              "slug": "office-location",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            },
+            {
+              "url": "planning/division",
+              "name": "Divisions",
+              "slug": "division",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            },
+            {
+              "url": "planning/section",
+              "name": "Sections",
+              "slug": "section",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            },
+            {
+              "url": "planning/unit",
+              "name": "Units",
+              "slug": "unit",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CPR ",
+          "slug": "CPR Employee",
+          "roles": [
+            "HR-PLANNING"
+          ],
+          "submenu": [
+            {
+              "url": "forms/cpr",
+              "name": "List",
+              "slug": "cpr",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            },
+            {
+              "url": "/forms/cpr/employee",
+              "name": " Employee",
+              "slug": "forms.cpr.employee",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            },
+            {
+              "url": "/forms/cprrequest",
+              "name": " Request",
+              "slug": "forms.cprrequest",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "User Management",
+          "slug": "user-management",
+          "roles": [
+            "HR-PLANNING"
+          ],
+          "submenu": [
+            {
+              "url": "planning/user-management",
+              "name": "User Enrollment",
+              "slug": "user-management",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            },
+            {
+              "url": "planning/user-permission",
+              "name": "User Permission",
+              "slug": "user-permission",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            }
+          ]
         }
       ]
     },
     {
-      "name": "Layouts",
-      "icon": "menu-icon tf-icons ri-layout-2-line",
-      "slug": "layouts",
+      "name": "User Profile",
+      "icon": "menu-icon tf-icons ri-user-line",
+      "slug": "profile",
+      "roles": [
+        "HR-PLANNING",
+        "HR-WELFARE",
+        "HR-PAS",
+        "HR-L&D",
+        "EMPLOYEE"
+      ],
       "submenu": [
         {
+          "url": "profile/basic-information",
+          "name": "Basic Information",
+          "slug": "basic"
+        },
+        {
+          "url": "profile/family-background",
+          "name": "Family Background",
+          "slug": "family-background"
+        },
+        {
+          "url": "profile/education",
+          "name": "Educational Background",
+          "slug": "education"
+        },
+        {
+          "url": "profile/cs-eligibility",
+          "name": "CS Eligibility",
+          "slug": "cs-eligibility"
+        },
+        {
+          "url": "profile/work-experience",
+          "name": "Work Experience",
+          "slug": "work-experience"
+        },
+        {
+          "url": "profile/voluntary-work",
+          "name": "Voluntary Work",
+          "slug": "voluntary-work"
+        },
+        {
+          "url": "profile/learning-development",
+          "name": "Learning and Development",
+          "slug": "landd"
+        },
+        {
+          "url": "profile/references",
+          "name": "References",
+          "slug": "references"
+        },
+        {
+          "url": "profile/government-ids",
+          "name": "Government ID",
+          "slug": "id"
+        },
+        {
+          "url": "profile/non-academic",
+          "name": "Non-academic",
+          "slug": "non-academic"
+        },
+        {
+          "url": "profile/organization",
+          "name": "Organization",
+          "slug": "organization"
+        },
+        {
+          "url": "profile/skills",
+          "name": "Skills",
+          "slug": "skills"
+        },
+        {
+          "url": "profile/other-information",
+          "name": "Other Information",
+          "slug": "other-information"
+        }
+      ]
+    },
+    {
+      "name": "Forms",
+      "icon": "menu-icon tf-icons ri-file-list-3-line",
+      "slug": "profile",
+      "roles": [
+        "HR-PLANNING",
+        "HR-WELFARE",
+        "HR-PAS",
+        "HR-L&D",
+        "EMPLOYEE"
+      ],
+      "submenu": [
+        {
+          "url": "forms/arta",
+          "name": "ARTA ID",
+          "slug": "arta"
+        },
+        {
+          "url": "forms/outslips",
+          "name": "Out Slip",
+          "slug": "outslips",
+          "children": [
+            {
+              "url": "forms/outslips",
+              "name": "List",
+              "slug": "outslips-list"
+            },
+            {
+              "url": "forms/outslip/form",
+              "name": "Form",
+              "slug": "outslip-form"
+            }
+          ]
+        },
+        {
+          "url": "forms/leaves",
+          "name": "Leave",
+          "slug": "leaves",
+          "children": [
+            {
+              "url": "forms/leaves",
+              "name": "List",
+              "slug": "leave-list"
+            },
+            {
+              "url": "forms/leaves/form",
+              "name": "Form",
+              "slug": "leave-form"
+            }
+          ]
+        },
+        {
+          "url": "forms/gad_profile/create",
+          "name": "GAD Profile",
+          "slug": "gad_profile"
+        },
+        {
+          "url": "forms/ethnicity/create",
+          "name": "Ethnicity",
+          "slug": "ethnicity"
+        },
+        {
+          "url": "forms/medical/create",
+          "name": "Medical health",
+          "slug": "medical"
+        },
+        {
+          "url": "forms/solo_parent/create",
+          "name": "Solo Parent",
+          "slug": "solo_parent"
+        },
+        {
+          "url": "forms/travel",
+          "name": "Travel Order",
+          "slug": "travel",
+          "children": [
+            {
+              "url": "forms/travel",
+              "name": "List",
+              "slug": "travel-list"
+            },
+            {
+              "url": "forms/travel/create",
+              "name": "Form",
+              "slug": "travel-form"
+            }
+          ]
+        },
+        {
+          "url": "forms/special/index",
+          "name": "Special Order",
+          "slug": "special-order"
+        },
+        {
+          "url": "profile/government-ids",
+          "name": "Request Form Application",
+          "slug": "id"
+        },
+        {
+          "url": "forms/cpremployee",
+          "name": "CPR",
+          "slug": "id"
+        }
+      ]
+    },
+    {
+      "name": "SALN",
+      "icon": "menu-icon tf-icons ri-file-shield-line",
+      "slug": "profile",
+      "roles": [
+        "HR-PLANNING",
+        "HR-WELFARE",
+        "HR-PAS",
+        "HR-L&D",
+        "EMPLOYEE"
+      ],
+      "submenu": [
+        {
+          "url": "profile/basic-information",
+          "name": "Real Properties",
+          "slug": "basic"
+        },
+        {
+          "url": "profile/family-background",
+          "name": "Personal Properties",
+          "slug": "family-background"
+        },
+        {
+          "url": "profile/education",
+          "name": "Creditors",
+          "slug": "education"
+        },
+        {
+          "url": "profile/cs-eligibility",
+          "name": "Business Interest and Financial Connections",
+          "slug": "cs-eligibility"
+        },
+        {
+          "url": "profile/work-experience",
+          "name": "Relatove in the Government Service",
+          "slug": "work-experience"
+        },
+        {
+          "url": "profile/voluntary-work",
+          "name": "Print SALN",
+          "slug": "voluntary-work"
+        }
+      ]
+    },
+    {
+      "name": "History",
+      "icon": "menu-icon tf-icons ri-history-line",
+      "slug": "profile",
+      "roles": [
+        "HR-PLANNING",
+        "HR-WELFARE",
+        "HR-PAS",
+        "HR-L&D",
+        "EMPLOYEE"
+      ],
+      "submenu": [
+        {
+          "url": "outslip/form",
+          "name": "Outslip",
+          "slug": "family-background"
+        },
+        {
+          "url": "profile/education",
+          "name": "Leave",
+          "slug": "education"
+        },
+        {
+          "name": "Employment Data",
+          "slug": "employment-data",
+          "roles": [
+            "HR-PLANNING"
+          ],
+          "submenu": [
+            {
+              "url": "planning/employment-status",
+              "name": "Employment Status",
+              "slug": "employment-status",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            },
+            {
+              "url": "planning/position",
+              "name": "Position",
+              "slug": "position",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            },
+            {
+              "url": "planning/item-numbers",
+              "name": "Item Number",
+              "slug": "item-numbers",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "OBSU",
+          "slug": "OBSU",
+          "roles": [
+            "HR-PLANNING"
+          ],
+          "submenu": [
+            {
+              "url": "planning/office-location",
+              "name": "Office Locations",
+              "slug": "office-location",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            },
+            {
+              "url": "planning/division",
+              "name": "Divisions",
+              "slug": "division",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            },
+            {
+              "url": "planning/section",
+              "name": "Sections",
+              "slug": "section",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            },
+            {
+              "url": "planning/unit",
+              "name": "Units",
+              "slug": "unit",
+              "roles": [
+                "HR-PLANNING"
+              ]
+            }
+          ]
+        },
+        {
+          "url": "planning/unfilled-positions",
+          "name": "Unfilled Positions",
+          "slug": "unfilled-positions",
+          "roles": [
+            "HR-PLANNING"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PAS",
+      "icon": "menu-icon tf-icons ri-layout-2-line",
+      "slug": "tables",
+      "roles": [
+        "HR-PAS"
+      ],
+      "submenu": [
+        {
+          "url": "pas/employeeslist",
+          "name": "List of Employees",
+          "slug": "employeeslist",
+          "roles": [
+            "HR-PAS"
+          ]
+        },
+        {
           "url": "layouts/without-menu",
-          "name": "Without menu",
-          "slug": "layouts-without-menu"
+          "name": "Payroll",
+          "slug": "without-menu",
+          "roles": [
+            "HR-PAS"
+          ],
+          "submenu": [
+            {
+              "url": "pas/dtr",
+              "name": "Upload DTR",
+              "slug": "DTR",
+              "roles": [
+                "HR-PAS"
+              ]
+            },
+            {
+              "url": "pas/importpayroll",
+              "name": "Import Payroll",
+              "slug": "importpayroll",
+              "roles": [
+                "HR-PAS"
+              ]
+            },
+            {
+              "url": "pas/summary_of_lates",
+              "name": "Summary of Lates",
+              "slug": "summary_of_lates",
+              "roles": [
+                "HR-PAS"
+              ]
+            },
+            {
+              "url": "pas/payroll",
+              "name": "Payroll",
+              "slug": "payroll",
+              "roles": [
+                "HR-PAS"
+              ]
+            },
+            {
+              "url": "pas/tax",
+              "name": "Tax",
+              "slug": "tax",
+              "roles": [
+                "HR-PAS"
+              ]
+            },
+            {
+              "url": "pas/deductions",
+              "name": "Deductions",
+              "slug": "deductions",
+              "roles": [
+                "HR-PAS"
+              ]
+            },
+            {
+              "url": "pas/leavecredits",
+              "name": "Leave Credits",
+              "slug": "leavecredits",
+              "roles": [
+                "HR-PAS"
+              ]
+            },
+            {
+              "url": "pas/fundsource",
+              "name": "Fund Source",
+              "slug": "fundsource",
+              "roles": [
+                "HR-PAS"
+              ]
+            },
+            {
+              "url": "pas/reports",
+              "name": "Reports",
+              "slug": "reports",
+              "roles": [
+                "HR-PAS"
+              ]
+            }
+          ]
         },
         {
-          "url": "layouts/without-navbar",
-          "name": "Without navbar",
-          "slug": "layouts-without-navbar"
+          "url": "#",
+          "name": "Requests",
+          "slug": "requests",
+          "roles": [
+            "HR-PAS"
+          ],
+          "submenu": [
+            {
+              "url": "/requests/leave",
+              "name": "Leave",
+              "slug": "leave",
+              "roles": [
+                "HR-PAS"
+              ]
+            },
+            {
+              "url": "/requests/outslip",
+              "name": "Outslip",
+              "slug": "outslip",
+              "roles": [
+                "HR-PAS"
+              ]
+            },
+            {
+              "url": "/requests/request_forms",
+              "name": "Request Forms",
+              "slug": "request_forms",
+              "roles": [
+                "HR-PAS"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Welfare",
+      "icon": "menu-icon tf-icons ri-layout-2-line",
+      "slug": "ui",
+      "roles": [
+        "HR-WELFARE"
+      ],
+      "submenu": [
+        {
+          "url": "welfare/dashboardwelfare",
+          "name": "Dashboard",
+          "slug": "dashboardwelfare",
+          "roles": [
+            "HR-WELFARE"
+          ]
         },
         {
-          "url": "layouts/container",
-          "name": "Container",
-          "slug": "layouts-container"
+          "url": "welfare/memorandum",
+          "name": "Archive of Memorandum",
+          "slug": "memorandum",
+          "roles": [
+            "HR-WELFARE"
+          ]
         },
         {
-          "url": "layouts/fluid",
-          "name": "Fluid",
-          "slug": "layouts-fluid"
+          "url": "welfare/awardees",
+          "name": "Hall of Awardees",
+          "slug": "awardees",
+          "roles": [
+            "HR-WELFARE"
+          ]
+        },
+        {
+          "url": "welfare/overview",
+          "name": "DSWD Rewards Program Overview and Committee",
+          "slug": "welfare/overview",
+          "roles": [
+            "HR-WELFARE"
+          ]
+        },
+        {
+          "url": "welfare/character",
+          "name": "Character Building Program",
+          "slug": "character",
+          "roles": [
+            "HR-WELFARE"
+          ]
+        },
+        {
+          "url": "welfare/monitoring",
+          "name": "Monitoring and Evaluation of the Awardee",
+          "slug": "monitoring",
+          "roles": [
+            "HR-WELFARE"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Learning & Development",
+      "icon": "menu-icon tf-icons ri-layout-2-line",
+      "slug": "listofTrainings",
+      "roles": [
+        "HR-L&D"
+      ],
+      "submenu": [
+        {
+          "url": "learning/listofTrainings",
+          "name": "List of Employee",
+          "slug": "listofTrainings",
+          "roles": [
+            "HR-L&D"
+          ]
+        },
+        {
+          "url": "learning/trainings",
+          "name": "Courses",
+          "slug": "courses",
+          "roles": [
+            "HR-L&D"
+          ]
+        },
+        {
+          "url": "learning/events",
+          "name": "Events",
+          "slug": "events",
+          "roles": [
+            "HR-L&D"
+          ]
+        },
+        {
+          "url": "learning/calendar",
+          "name": "Calendar",
+          "slug": "calendar",
+          "roles": [
+            "HR-L&D"
+          ]
+        },
+        {
+          "url": "learning/scholarship",
+          "name": "Scholarships",
+          "slug": "scholarship",
+          "roles": [
+            "HR-L&D"
+          ]
         },
         {
           "url": "layouts/blank",
-          "name": "Blank",
-          "slug": "layouts-blank",
+          "name": "Reports",
+          "slug": "blank",
+          "roles": [
+            "HR-L&D"
+          ],
+          "target": "_blank"
+        },
+        {
+          "url": "layouts/blank",
+          "name": "Users",
+          "slug": "blank",
+          "roles": [
+            "HR-L&D"
+          ],
           "target": "_blank"
         }
       ]
     },
     {
-      "name": "Account Settings",
-      "icon": "menu-icon tf-icons ri-layout-left-line",
-      "slug": "pages-account-settings",
-      "submenu": [
-        {
-          "url": "pages/account-settings-account",
-          "name": "Account",
-          "slug": "pages-account-settings-account"
-        },
-        {
-          "url": "pages/account-settings-notifications",
-          "name": "Notifications",
-          "slug": "pages-account-settings-notifications"
-        },
-        {
-          "url": "pages/account-settings-connections",
-          "name": "Connections",
-          "slug": "pages-account-settings-connections"
-        }
-      ]
-    },
-    {
-      "name": "Authentications",
-      "icon": "menu-icon tf-icons ri-shield-keyhole-line",
-      "slug": "auth",
-      "submenu": [
-        {
-          "url": "auth/login-basic",
-          "name": "Login",
-          "slug": "auth-login-basic",
-          "target": "_blank"
-        },
-        {
-          "url": "auth/register-basic",
-          "name": "Register",
-          "slug": "auth-register-basic",
-          "target": "_blank"
-        },
-        {
-          "url": "auth/forgot-password-basic",
-          "name": "Forgot Password",
-          "slug": "auth-forgot-password-basic",
-          "target": "_blank"
-        }
-      ]
-    },
-    {
-      "name": "Misc",
-      "icon": "menu-icon tf-icons ri-instance-line",
-      "slug": "pages-misc",
-      "submenu": [
-        {
-          "url": "pages/misc-error",
-          "name": "Error",
-          "slug": "pages-misc-error",
-          "target": "_blank"
-        },
-        {
-          "url": "pages/misc-under-maintenance",
-          "name": "Under Maintenance",
-          "slug": "pages-misc-under-maintenance",
-          "target": "_blank"
-        }
-      ]
-    },
-    {
-      "menuHeader": "Components"
-    },
-    {
-      "name": "Cards",
-      "icon": "menu-icon tf-icons ri-bank-card-2-line",
-      "slug": "cards-basic",
-      "url": "cards/basic"
-    },
-    {
-      "name": "User interface",
-      "icon": "menu-icon tf-icons ri-toggle-line",
-      "slug": "ui",
-      "submenu": [
-        {
-          "url": "ui/accordion",
-          "name": "Accordion",
-          "slug": "ui-accordion"
-        },
-        {
-          "url": "ui/alerts",
-          "name": "Alerts",
-          "slug": "ui-alerts"
-        },
-        {
-          "url": "ui/badges",
-          "name": "Badges",
-          "slug": "ui-badges"
-        },
-        {
-          "url": "ui/buttons",
-          "name": "Buttons",
-          "slug": "ui-buttons"
-        },
-        {
-          "url": "ui/carousel",
-          "name": "Carousel",
-          "slug": "ui-carousel"
-        },
-        {
-          "url": "ui/collapse",
-          "name": "Collapse",
-          "slug": "ui-collapse"
-        },
-        {
-          "url": "ui/dropdowns",
-          "name": "Dropdowns",
-          "slug": "ui-dropdowns"
-        },
-        {
-          "url": "ui/footer",
-          "name": "Footer",
-          "slug": "ui-footer"
-        },
-        {
-          "url": "ui/list-groups",
-          "name": "List Groups",
-          "slug": "ui-list-groups"
-        },
-        {
-          "url": "ui/modals",
-          "name": "Modals",
-          "slug": "ui-modals"
-        },
-        {
-          "url": "ui/navbar",
-          "name": "Navbar",
-          "slug": "ui-navbar"
-        },
-        {
-          "url": "ui/offcanvas",
-          "name": "Offcanvas",
-          "slug": "ui-offcanvas"
-        },
-        {
-          "url": "ui/pagination-breadcrumbs",
-          "name": "Pagination & Breadcrumbs",
-          "slug": "ui-pagination-breadcrumbs"
-        },
-        {
-          "url": "ui/progress",
-          "name": "Progress",
-          "slug": "ui-progress"
-        },
-        {
-          "url": "ui/spinners",
-          "name": "Spinners",
-          "slug": "ui-spinners"
-        },
-        {
-          "url": "ui/tabs-pills",
-          "name": "Tabs & Pills",
-          "slug": "ui-tabs-pills"
-        },
-        {
-          "url": "ui/toasts",
-          "name": "Toasts",
-          "slug": "ui-toasts"
-        },
-        {
-          "url": "ui/tooltips-popovers",
-          "name": "Tooltips & Popovers",
-          "slug": "ui-tooltips-popovers"
-        },
-        {
-          "url": "ui/typography",
-          "name": "Typography",
-          "slug": "ui-typography"
-        }
-      ]
-    },
-    {
-      "name": "Extended UI",
-      "icon": "menu-icon tf-icons ri-box-3-line",
-      "slug": "extended",
-      "submenu": [
-        {
-          "url": "extended/ui-perfect-scrollbar",
-          "name": "Perfect Scrollbar",
-          "slug": "extended-ui-perfect-scrollbar"
-        },
-        {
-          "url": "extended/ui-text-divider",
-          "name": "Text Divider",
-          "slug": "extended-ui-text-divider"
-        }
-      ]
-    },
-    {
-      "url": "icons/icons-ri",
-      "icon": "menu-icon tf-icons ri-remixicon-line",
-      "name": "Icons",
-      "slug": "icons-ri"
-    },
-    {
-      "menuHeader": "Forms & Tables"
-    },
-    {
-      "name": "Form Elements",
-      "icon": "menu-icon tf-icons ri-radio-button-line",
-      "slug": "forms",
-      "submenu": [
-        {
-          "url": "forms/basic-inputs",
-          "name": "Basic Inputs",
-          "slug": "forms-basic-inputs"
-        },
-        {
-          "url": "forms/input-groups",
-          "name": "Input groups",
-          "slug": "forms-input-groups"
-        }
-      ]
-    },
-    {
-      "name": "Form Layouts",
-      "icon": "menu-icon tf-icons ri-box-3-line",
-      "slug": "form-layouts",
-      "submenu": [
-        {
-          "url": "form/layouts-vertical",
-          "name": "Vertical Form",
-          "slug": "form-layouts-vertical"
-        },
-        {
-          "url": "form/layouts-horizontal",
-          "name": "Horizontal Form",
-          "slug": "form-layouts-horizontal"
-        }
-      ]
-    },
-    {
-      "menuHeader": "Misc"
-    },
-    {
-      "url": "https://github.com/themeselection/materio-bootstrap-html-laravel-admin-template-free/issues",
-      "icon": "menu-icon tf-icons ri-lifebuoy-line",
-      "name": "Support",
-      "slug": "support",
-      "target": "_blank"
-    },
-    {
-      "url": "https://themeselection.com/demo/materio-bootstrap-html-admin-template/documentation/laravel-introduction.html",
-      "icon": "menu-icon tf-icons ri-article-line",
-      "name": "Documentation",
-      "slug": "documentation",
-      "target": "_blank"
+      "menuHeader": "Version 1.0 (2025)"
     }
   ]
 }

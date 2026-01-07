@@ -159,3 +159,27 @@ let menu, animate;
   // Auto update menu collapsed/expanded based on the themeConfig
   window.Helpers.setCollapsed(true, false);
 })();
+
+// Fund Source Modal Function
+// document.addEventListener('DOMContentLoaded', function () {
+//   const editModal = document.getElementById('editModal');
+//   editModal.addEventListener('show.bs.modal', function (event) {
+//     const button = event.relatedTarget;
+
+
+//     // Dynamically set form action to /fundsource/{id}
+//     const form = document.getElementById('editForm');
+//     form.action = `/fundsource/${id}`;
+//   });
+// });
+
+
+
+
+
+
+
+
+
+
+
